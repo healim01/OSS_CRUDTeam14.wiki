@@ -38,6 +38,8 @@ Mini project 기능
 - 학년별 검색
 
 
+
+-------------------
 * Owner : 최혜림
 * Collaborator : 김민기
 * Developer : 최혜림
