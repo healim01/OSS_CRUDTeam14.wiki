@@ -4,13 +4,13 @@
 함수 설명
 --------
 
-typedef struct{
-    int type; // 제품 종류 ( 1. 음료  2. 과자  3. 라면  4. 밥,죽 )
-	char name[60]; // 제품 이름
-	int price; // 제품 가격
-	int wight; // 제품 무게 
-    int count; // 제품 개수
-} Product;
+typedef struct{ <br>
+    int type; // 제품 종류 ( 1. 음료  2. 과자  3. 라면  4. 밥,죽 ) <br>
+	char name[60]; // 제품 이름 <br>
+	int price; // 제품 가격 <br>
+	int wight; // 제품 무게 <br>
+    int count; // 제품 개수 <br>
+} Product; <br>
 
 
 int selectMenu();<br>
