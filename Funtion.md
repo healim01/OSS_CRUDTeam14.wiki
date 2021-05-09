@@ -17,22 +17,21 @@ int selectMenu()<br>
 -> 편의점 재고 관리 프로그램의 선택사항 메뉴를 보여준다. 
 
 int createProduct(Product *p) <br>
-![image](https://user-images.githubusercontent.com/74346290/117570344-ae77bb80-b104-11eb-88f3-336e4cd0419f.png)
+![image](https://user-images.githubusercontent.com/74346290/117570344-ae77bb80-b104-11eb-88f3-336e4cd0419f.png) <br>
 -> 편의점 재고 관리를 위한 상품을 추가를 위한 함수이다. 
 
 int updateProduct(Product *p) <br>
-<img width="426" alt="스크린샷 2021-05-09 오후 4 49 01" src="https://user-images.githubusercontent.com/79801529/117564345-8d07d700-b0e6-11eb-8170-eabb0807cb45.png">
+<img width="426" alt="스크린샷 2021-05-09 오후 4 49 01" src="https://user-images.githubusercontent.com/79801529/117564345-8d07d700-b0e6-11eb-8170-eabb0807cb45.png"> <br>
 -> 기존에 있던 재고와 다르게 상품을 새로 추가하기 위한 함수이다. 
 
 void listProduct(Product *p[],int num) <br>
-<img width="403" alt="스크린샷 2021-05-09 오후 9 08 05" src="https://user-images.githubusercontent.com/79801529/117571719-b5093180-b10a-11eb-9664-d3f8abb61c62.png">
-
+<img width="403" alt="스크린샷 2021-05-09 오후 9 08 05" src="https://user-images.githubusercontent.com/79801529/117571719-b5093180-b10a-11eb-9664-d3f8abb61c62.png"> <br>
 -> 현재 편의점에 있는 상품들의 목록,재고, 무게,를 보여준다. 
 
 void managerStore(Product *p[], int num) <br>
-![image](https://user-images.githubusercontent.com/74346290/117570368-c5b6a900-b104-11eb-8b83-4bbb657b05a4.png)
+![image](https://user-images.githubusercontent.com/74346290/117570368-c5b6a900-b104-11eb-8b83-4bbb657b05a4.png) <br>
 -> 현재 편의점에 있는 남은 재고의 모습을 보여준다. 
 
 int deleteProduct(Product *p[], int no) <br>
-<img width="372" alt="스크린샷 2021-05-09 오후 9 04 00" src="https://user-images.githubusercontent.com/79801529/117571590-28f70a00-b10a-11eb-9c1d-54ca7643b9fb.png">
+<img width="372" alt="스크린샷 2021-05-09 오후 9 04 00" src="https://user-images.githubusercontent.com/79801529/117571590-28f70a00-b10a-11eb-9c1d-54ca7643b9fb.png"> <br>
 -> 해당 물품을 제거한다.  
