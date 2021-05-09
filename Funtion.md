@@ -16,14 +16,14 @@ typedef struct{
 int selectMenu();<br>
 <img width="257" alt="스크린샷 2021-05-09 오후 4 40 03" src="https://user-images.githubusercontent.com/79801529/117564190-d7d51f00-b0e5-11eb-80e2-03feae0e2299.png"> <br>
 
-
 int createProduct(Product *p); <br>
-![image] (<스크린샷 2021-05-09 오후 8.18.43>)
+![image](https://user-images.githubusercontent.com/74346290/117570344-ae77bb80-b104-11eb-88f3-336e4cd0419f.png)
 
 int updateProduct(Product *p); <br>
 <img width="426" alt="스크린샷 2021-05-09 오후 4 49 01" src="https://user-images.githubusercontent.com/79801529/117564345-8d07d700-b0e6-11eb-8170-eabb0807cb45.png">
 
+void listProduct(Product *p[],int num); <br>
 
-void listProduct(Product *p[],int num);
 
-void managerStore(Product *p[], int num);
+void managerStore(Product *p[], int num); <br>
+![image](https://user-images.githubusercontent.com/74346290/117570368-c5b6a900-b104-11eb-8b83-4bbb657b05a4.png)
