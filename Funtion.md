@@ -18,7 +18,7 @@ int selectMenu();<br>
 
 
 int createProduct(Product *p); <br>
-![image](<스크린샷 2021-05-09 오후 8.18.43>)
+<img = 스크린샷 2021-05-09 오후 8.18.43 , width = "500">
 여기
 
 int updateProduct(Product *p); <br>
