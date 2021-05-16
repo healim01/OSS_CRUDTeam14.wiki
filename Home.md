@@ -11,9 +11,19 @@ Mini project 주제
 Mini project 기능
 -----------------
 편의점 재고 관리를 위해 종류, 이름,가격,무게,CRUD 한다.
-이러한 정보를 토대로 하여 삭제 및 관리를 할 수 있도록 한다. 
+이러한 정보를 토대로 하여 삭제 및 관리를 할 수 있도록 한다.   
+
+
 
 [1. 서비스](https://github.com/healimfx/OSS_CRUDTeam14.wiki.git)
+
+
+[2. 함수 기능](https://github.com/healimfx/OSS_CRUDTeam14.wiki.git)
+
+
+[3. 협업](https://github.com/healimfx/OSS_CRUDTeam14.wiki.git)
+
+
 
 * Owner : 최혜림
 * Collaborator : 김민기 
