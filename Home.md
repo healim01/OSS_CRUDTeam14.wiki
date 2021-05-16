@@ -1,4 +1,3 @@
-Welcome to the OSS_CRUDTeam14 wiki!
 
 Mini project 주제
 =================
