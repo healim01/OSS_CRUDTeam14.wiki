@@ -1,4 +1,5 @@
-## 1. 서비스
+## 1. 서비스  
+![최혜림과제](https://user-images.githubusercontent.com/74346290/118390190-bbe2f780-b668-11eb-812b-f28890e4a3fb.png)  
 
  ### -> 서비스 가이드
 
