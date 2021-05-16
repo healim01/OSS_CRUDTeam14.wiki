@@ -12,7 +12,7 @@
  이번 OSS MINI Project에서는 이러한 편의점 재고관리의 프로그램을 구현함으로써 재고관리의 편의성을 높이려고 하였다. 
 
  (3) 플로우 차트 <br>
- <img width="413" alt="Pasted Graphic 1" src="https://user-images.githubusercontent.com/79801529/118387475-ad411400-b659-11eb-8483-6c7cd6582e3b.png"> <br> <br>
+ <img width="200" alt="Pasted Graphic 1" src="https://user-images.githubusercontent.com/79801529/118387475-ad411400-b659-11eb-8483-6c7cd6582e3b.png"> <br> <br>
 
  (4) 기대효과
    1. 종류별 상품을 재고관리를 통해 종류를 확인 가능
