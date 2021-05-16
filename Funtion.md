@@ -63,13 +63,13 @@ typedef struct{ <br>
 
   1. 사용기술 스택
    * C
-   * Makefile
+   * Makefile  
 
 
   2. 협업도구
    * Gitgub
-   * Zoom
+   * Zoom  
 
 
   3. IDE
-   * Visual Studio Code
+   * Visual Studio Code  
