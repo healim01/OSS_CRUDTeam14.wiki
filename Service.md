@@ -24,7 +24,7 @@
 
    1. 사용설명
 
-   1) 메뉴 <br>
+   #### 1) 메뉴 <br>
    <img width="450" alt="Convenience Store" src="https://user-images.githubusercontent.com/79801529/118387768-402e7e00-b65b-11eb-9956-c169ab9c1b2c.png"> <br>
     -> 편의점 재고관리 프로그램의 메뉴로 종료를 포함하여 선택 사항이 10가지의 메뉴로 구성되어있다
 
@@ -42,10 +42,10 @@
 
 
    5) 저장 <br>
-   <img width="495" alt="saveData" src="https://user-images.githubusercontent.com/74346290/118389442-f8145900-b664-11eb-8e7d-5a30d59e1693.png"> <br>
+   <img width="450" alt="saveData" src="https://user-images.githubusercontent.com/74346290/118389442-f8145900-b664-11eb-8e7d-5a30d59e1693.png"> <br>
    -> 현재 편의점에 있는 재고들을 저장할 수 있다. 
 
-   <img width="526" alt="storefile" src="https://user-images.githubusercontent.com/74346290/118389443-fb0f4980-b664-11eb-83e4-360e2cadc3e8.png"> <br>
+   <img width="450" alt="스크린샷 2021-05-16 오후 4 41 02" src="https://user-images.githubusercontent.com/74346290/118389602-96a0ba00-b665-11eb-85d7-c864a8871359.png"> <br>
    -> 저장 메뉴 실행결과
 
 
@@ -71,7 +71,8 @@
    <img width="450" alt="Convenience Store" src="https://user-images.githubusercontent.com/79801529/118387874-d1055980-b65b-11eb-95fe-ed30980b6dca.png"> <br>
 
 
- -> 기술상세
+### -> 기술상세
+
   1. 사용기술 스택
    * C
    * Makefile
