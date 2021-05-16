@@ -38,7 +38,7 @@ typedef struct{ <br>
 
 
    #### 6) 검색 <br>
-      (1) 제품으로 검색  
+       (1) 제품으로 검색  
    <img width="450" alt="searchName" src="https://user-images.githubusercontent.com/74346290/118389485-22661680-b665-11eb-9bef-c66d617ab5b0.png"><br>
    -> 저장한 이름으로 검색 할 수 있다. 
 
@@ -48,7 +48,7 @@ typedef struct{ <br>
 
        (3) 제품 가격으로 검색 
    <img width="450" alt="searchPrice" src="https://user-images.githubusercontent.com/74346290/118389495-28f48e00-b665-11eb-952f-9ed28f6b7523.png"> <br>
-   -> 저장한 가격대(천원)을 단위로 검색 할 수 있다. 
+   -> 저장한 가격대(오천원)을 단위로 검색 할 수 있다. 
 
    #### 7) 재고관리 <br>
    <img width="450" alt="Pasted Graphic 14" src="https://user-images.githubusercontent.com/79801529/118387870-cf3b9600-b65b-11eb-8952-32bf0279fb3d.png"> <br>
@@ -56,6 +56,7 @@ typedef struct{ <br>
 
    #### 8) 종료 <br>
    <img width="450" alt="Convenience Store" src="https://user-images.githubusercontent.com/79801529/118387874-d1055980-b65b-11eb-95fe-ed30980b6dca.png"> <br>
+   -> 종료 메뉴인 0 입력시 모든 실행이 종류된다. 
 
 
 ### -> 기술상세
