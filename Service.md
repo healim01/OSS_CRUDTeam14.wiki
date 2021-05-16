@@ -11,7 +11,7 @@
  이러한 편의점에서 가장 중요한 것은 상품들의 재고관리일 것이다. 
  이번 OSS MINI Project에서는 이러한 편의점 재고관리의 프로그램을 구현함으로써 재고관리의 편의성을 높이려고 하였다. 
 
- (3) 플로우 차트
+ (3) 플로우 차트 <br>
  <img width="413" alt="Pasted Graphic 1" src="https://user-images.githubusercontent.com/79801529/118387475-ad411400-b659-11eb-8483-6c7cd6582e3b.png">
 
  (4) 기대효과
@@ -21,50 +21,50 @@
 
  -> 사용가이드 
    1. 사용설명
-   1) 메뉴
+   1) 메뉴 <br>
    <img width="530" alt="Convenience Store" src="https://user-images.githubusercontent.com/79801529/118387768-402e7e00-b65b-11eb-9956-c169ab9c1b2c.png">
     -> 편의점 재고관리 프로그램의 메뉴로 종료를 포함하여 선택 사항이 10가지의 메뉴로 구성되어있다
 
 
-   2) 추가&수정
+   2) 추가&수정 <br>
    <img width="426" alt="Pasted Graphic 4" src="https://user-images.githubusercontent.com/79801529/118387780-4fadc700-b65b-11eb-87ab-25938efd9ba4.png">
-   -> 하나의 상품에 대한 종류/이름/가격/무게/재고에 대하여 추가하고 저장한다. 
+   -> 하나의 상품에 대한 종류/이름/가격/무게/재고에 대하여 추가하고 저장한다. <br>
 
    <img width="501" alt="Pasted Graphic 5" src="https://user-images.githubusercontent.com/79801529/118387785-5b00f280-b65b-11eb-9b10-327d75fa67fe.png">
-   -> 상품에 대해서 종류/이름/가격/무게/재고 개수에 대한 오류가 있을때 수정하여 저장할 수 있다. 
+   -> 상품에 대해서 종류/이름/가격/무게/재고 개수에 대한 오류가 있을때 수정하여 저장할 수 있다. <br>
 
    <img width="464" alt="Pasted Graphic 6" src="https://user-images.githubusercontent.com/79801529/118387792-63592d80-b65b-11eb-9f86-f86cbb931b3f.png">
    -> 변환결과
 
-   3) 삭제
+   3) 삭제 <br>
    <img width="481" alt="Pasted Graphic 7" src="https://user-images.githubusercontent.com/79801529/118387808-81269280-b65b-11eb-9d17-22c8c9b3cf77.png">
-   -> 하나의 물품에 대하여 삭제할 수 있다. 
+   -> 하나의 물품에 대하여 삭제할 수 있다. <br>
 
    <img width="493" alt="Pasted Graphic 8" src="https://user-images.githubusercontent.com/79801529/118387830-94396280-b65b-11eb-81f7-e67689b7eeaa.png">
    -> 삭제 결과
 
-   4) 저장
+   4) 저장 <br>
    <img width="468" alt="Pasted Graphic 9" src="https://user-images.githubusercontent.com/79801529/118387841-a3201500-b65b-11eb-85ea-08aa38a39c2a.png">
-   -> 현재 편의점에 있는 재고들을 저장할 수 있다. 
+   -> 현재 편의점에 있는 재고들을 저장할 수 있다. <br>
 
    <img width="450" alt="Pasted Graphic 10" src="https://user-images.githubusercontent.com/79801529/118387849-b29f5e00-b65b-11eb-87cb-3c374bc41487.png">
    -> 저장 메뉴 실행결과
 
-   5) 검색 
+   5) 검색 <br>
    <img width="408" alt="Pasted Graphic 11" src="https://user-images.githubusercontent.com/79801529/118387861-c6e35b00-b65b-11eb-8e12-a049f3337574.png">
-   -> 저장한 이름으로 검색 할 수 있다. 
+   -> 저장한 이름으로 검색 할 수 있다. <br>
 
    <img width="491" alt="Pasted Graphic 12" src="https://user-images.githubusercontent.com/79801529/118387863-c945b500-b65b-11eb-862a-aadb8b298225.png">
-   -> 저장한 종류를 통해 검색 할 수 있다. 
+   -> 저장한 종류를 통해 검색 할 수 있다. <br>
 
    <img width="418" alt="Pasted Graphic 13" src="https://user-images.githubusercontent.com/79801529/118387865-cc40a580-b65b-11eb-99ea-b39ff8244852.png">
    -> 저장한 가격대(천원)을 단위로 검색 할 수 있다. 
 
-   6) 재고관리
+   6) 재고관리 <br>
    <img width="462" alt="Pasted Graphic 14" src="https://user-images.githubusercontent.com/79801529/118387870-cf3b9600-b65b-11eb-8952-32bf0279fb3d.png">
    현재 편의점 재고관리 프로그램에 저장한 프로그램에서 재고를 확인 할 수 있다. 
 
-   7) 종료
+   7) 종료 <br>
    <img width="382" alt="Convenience Store" src="https://user-images.githubusercontent.com/79801529/118387874-d1055980-b65b-11eb-95fe-ed30980b6dca.png">
 
 
