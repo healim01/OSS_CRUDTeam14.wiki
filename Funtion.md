@@ -1,4 +1,4 @@
-### 함수
+함수
 -------
  * 기본 struct 정보
 typedef struct{ <br>
