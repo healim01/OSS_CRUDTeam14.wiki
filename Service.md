@@ -50,15 +50,15 @@
 
 
    #### 6) 검색 <br>
-       (1) 제품으로 검색 <br>
+       (1) 제품으로 검색
    <img width="450" alt="searchName" src="https://user-images.githubusercontent.com/74346290/118389485-22661680-b665-11eb-9bef-c66d617ab5b0.png"><br>
    -> 저장한 이름으로 검색 할 수 있다. 
 
-       (2) 제품 종류로 검색 <br>
+       (2) 제품 종류로 검색 
    <img width="450" alt="searchType" src="https://user-images.githubusercontent.com/74346290/118389493-25f99d80-b665-11eb-835d-dc9814fc7c29.png"> <br>
    -> 저장한 종류를 통해 검색 할 수 있다. 
 
-       (3) 제품 가격으로 검색 <br>
+       (3) 제품 가격으로 검색 
    <img width="450" alt="searchPrice" src="https://user-images.githubusercontent.com/74346290/118389495-28f48e00-b665-11eb-952f-9ed28f6b7523.png"> <br>
    -> 저장한 가격대(천원)을 단위로 검색 할 수 있다. 
 
