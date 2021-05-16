@@ -11,8 +11,8 @@
  이러한 편의점에서 가장 중요한 것은 상품들의 재고관리일 것이다. 
  이번 OSS MINI Project에서는 이러한 편의점 재고관리의 프로그램을 구현함으로써 재고관리의 편의성을 높이려고 하였다. 
 
- (3) 플로우 차트 <br>
- <img width="413" alt="Pasted Graphic 1" src="https://user-images.githubusercontent.com/79801529/118387475-ad411400-b659-11eb-8483-6c7cd6582e3b.png">
+ (3) 플로우 차트
+ <img width="413" alt="Pasted Graphic 1" src="https://user-images.githubusercontent.com/79801529/118387475-ad411400-b659-11eb-8483-6c7cd6582e3b.png"> <br>
 
  (4) 기대효과
    1. 종류별 상품을 재고관리를 통해 종류를 확인 가능
@@ -21,20 +21,20 @@
 
  -> 사용가이드 
    1. 사용설명
-   1) 메뉴 <br>
-   <img width="530" alt="Convenience Store" src="https://user-images.githubusercontent.com/79801529/118387768-402e7e00-b65b-11eb-9956-c169ab9c1b2c.png">
+   1) 메뉴 
+   <img width="530" alt="Convenience Store" src="https://user-images.githubusercontent.com/79801529/118387768-402e7e00-b65b-11eb-9956-c169ab9c1b2c.png"> <br>
     -> 편의점 재고관리 프로그램의 메뉴로 종료를 포함하여 선택 사항이 10가지의 메뉴로 구성되어있다
 
 
-   2) 추가&수정 <br>
-   <img width="426" alt="Pasted Graphic 4" src="https://user-images.githubusercontent.com/79801529/118387780-4fadc700-b65b-11eb-87ab-25938efd9ba4.png">
+   2) 추가&수정
+   <img width="426" alt="Pasted Graphic 4" src="https://user-images.githubusercontent.com/79801529/118387780-4fadc700-b65b-11eb-87ab-25938efd9ba4.png"> <br>
    -> 하나의 상품에 대한 종류/이름/가격/무게/재고에 대하여 추가하고 저장한다.
 
 
-   <img width="501" alt="Pasted Graphic 5" src="https://user-images.githubusercontent.com/79801529/118387785-5b00f280-b65b-11eb-9b10-327d75fa67fe.png">
-   -> 상품에 대해서 종류/이름/가격/무게/재고 개수에 대한 오류가 있을때 수정하여 저장할 수 있다. <br>
+   <img width="501" alt="Pasted Graphic 5" src="https://user-images.githubusercontent.com/79801529/118387785-5b00f280-b65b-11eb-9b10-327d75fa67fe.png"> <br>
+   -> 상품에 대해서 종류/이름/가격/무게/재고 개수에 대한 오류가 있을때 수정하여 저장할 수 있다. 
 
-   <img width="464" alt="Pasted Graphic 6" src="https://user-images.githubusercontent.com/79801529/118387792-63592d80-b65b-11eb-9f86-f86cbb931b3f.png">
+   <img width="464" alt="Pasted Graphic 6" src="https://user-images.githubusercontent.com/79801529/118387792-63592d80-b65b-11eb-9f86-f86cbb931b3f.png"> <br>
    -> 변환결과
 
    3) 삭제 <br>
