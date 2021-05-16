@@ -29,17 +29,15 @@
     -> 편의점 재고관리 프로그램의 메뉴로 종료를 포함하여 선택 사항이 10가지의 메뉴로 구성되어있다
 
 
-   2) 추가&수정 <br>
-   <img width="450" alt="Pasted Graphic 4" src="https://user-images.githubusercontent.com/79801529/118387780-4fadc700-b65b-11eb-87ab-25938efd9ba4.png"> <br>
+   2) 추가
+   <img width="450" alt="스크린샷 2021-05-16 오후 4 29 19" src="https://user-images.githubusercontent.com/74346290/118389270-1a59a700-b664-11eb-9c7f-e5bc4e5ab27f.png"> <br>
    -> 하나의 상품에 대한 종류/이름/가격/무게/재고에 대하여 추가하고 저장한다.
 
-<img width="450" alt="Pasted Graphic 5" src="https://user-images.githubusercontent.com/79801529/118387785-5b00f280-b65b-11eb-9b10-327d75fa67fe.png"> <br>
+   3) 수정 <br>
+   <img width="450" alt="스크린샷 2021-05-16 오후 4 30 03" src="https://user-images.githubusercontent.com/74346290/118389284-2e050d80-b664-11eb-986f-e4d82cbd8049.png">
    -> 상품에 대해서 종류/이름/가격/무게/재고 개수에 대한 오류가 있을때 수정하여 저장할 수 있다. 
 
-   <img width="450" alt="Pasted Graphic 6" src="https://user-images.githubusercontent.com/79801529/118387792-63592d80-b65b-11eb-9f86-f86cbb931b3f.png"> <br>
-   -> 변환결과
-
-   3) 삭제 <br>
+   4) 삭제 <br>
    <img width="450" alt="Pasted Graphic 7" src="https://user-images.githubusercontent.com/79801529/118387808-81269280-b65b-11eb-9d17-22c8c9b3cf77.png"> <br>
    -> 하나의 물품에 대하여 삭제할 수 있다.
 
