@@ -38,15 +38,15 @@
    -> 변환결과
 
    3) 삭제 <br>
-   <img width="481" alt="Pasted Graphic 7" src="https://user-images.githubusercontent.com/79801529/118387808-81269280-b65b-11eb-9d17-22c8c9b3cf77.png">
-   -> 하나의 물품에 대하여 삭제할 수 있다. <br>
+   <img width="481" alt="Pasted Graphic 7" src="https://user-images.githubusercontent.com/79801529/118387808-81269280-b65b-11eb-9d17-22c8c9b3cf77.png"> <br>
+   -> 하나의 물품에 대하여 삭제할 수 있다.
 
-   <img width="493" alt="Pasted Graphic 8" src="https://user-images.githubusercontent.com/79801529/118387830-94396280-b65b-11eb-81f7-e67689b7eeaa.png">
+   <img width="493" alt="Pasted Graphic 8" src="https://user-images.githubusercontent.com/79801529/118387830-94396280-b65b-11eb-81f7-e67689b7eeaa.png"> <br>
    -> 삭제 결과
 
    4) 저장 <br>
-   <img width="468" alt="Pasted Graphic 9" src="https://user-images.githubusercontent.com/79801529/118387841-a3201500-b65b-11eb-85ea-08aa38a39c2a.png">
-   -> 현재 편의점에 있는 재고들을 저장할 수 있다. <br>
+   <img width="468" alt="Pasted Graphic 9" src="https://user-images.githubusercontent.com/79801529/118387841-a3201500-b65b-11eb-85ea-08aa38a39c2a.png"> <br>
+   -> 현재 편의점에 있는 재고들을 저장할 수 있다. 
 
    <img width="450" alt="Pasted Graphic 10" src="https://user-images.githubusercontent.com/79801529/118387849-b29f5e00-b65b-11eb-87cb-3c374bc41487.png"> <br>
    -> 저장 메뉴 실행결과
