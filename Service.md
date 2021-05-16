@@ -42,28 +42,30 @@
 
 
    5) 저장 <br>
-   <img width="450" alt="Pasted Graphic 9" src="https://user-images.githubusercontent.com/79801529/118387841-a3201500-b65b-11eb-85ea-08aa38a39c2a.png"> <br>
+   <img width="495" alt="saveData" src="https://user-images.githubusercontent.com/74346290/118389442-f8145900-b664-11eb-8e7d-5a30d59e1693.png"> <br>
    -> 현재 편의점에 있는 재고들을 저장할 수 있다. 
 
-   <img width="450" alt="Pasted Graphic 10" src="https://user-images.githubusercontent.com/79801529/118387849-b29f5e00-b65b-11eb-87cb-3c374bc41487.png"> <br>
+   <img width="526" alt="storefile" src="https://user-images.githubusercontent.com/74346290/118389443-fb0f4980-b664-11eb-83e4-360e2cadc3e8.png"> <br>
    -> 저장 메뉴 실행결과
+
+
 
    6) 검색 <br>
        (1) 제품으로 검색 <br>
-   <img width="450" alt="Pasted Graphic 11" src="https://user-images.githubusercontent.com/79801529/118387861-c6e35b00-b65b-11eb-8e12-a049f3337574.png"> <br>
+   <img width="450" alt="searchName" src="https://user-images.githubusercontent.com/74346290/118389485-22661680-b665-11eb-9bef-c66d617ab5b0.png"><br>
    -> 저장한 이름으로 검색 할 수 있다. 
 
        (2) 제품 종류로 검색 <br>
-   <img width="450" alt="Pasted Graphic 12" src="https://user-images.githubusercontent.com/79801529/118387863-c945b500-b65b-11eb-862a-aadb8b298225.png"> <br>
+   <img width="450" alt="searchType" src="https://user-images.githubusercontent.com/74346290/118389493-25f99d80-b665-11eb-835d-dc9814fc7c29.png"> <br>
    -> 저장한 종류를 통해 검색 할 수 있다. 
 
        (3) 제품 가격으로 검색 <br>
-   <img width="450" alt="Pasted Graphic 13" src="https://user-images.githubusercontent.com/79801529/118387865-cc40a580-b65b-11eb-99ea-b39ff8244852.png"> <br>
+   <img width="450" alt="searchPrice" src="https://user-images.githubusercontent.com/74346290/118389495-28f48e00-b665-11eb-952f-9ed28f6b7523.png"> <br>
    -> 저장한 가격대(천원)을 단위로 검색 할 수 있다. 
 
    7) 재고관리 <br>
    <img width="450" alt="Pasted Graphic 14" src="https://user-images.githubusercontent.com/79801529/118387870-cf3b9600-b65b-11eb-8952-32bf0279fb3d.png"> <br>
-   현재 편의점 재고관리 프로그램에 저장한 프로그램에서 재고를 확인 할 수 있다. 
+   -> 현재 편의점 재고관리 프로그램에 저장한 프로그램에서 재고를 확인 할 수 있다. 
 
    8) 종료 <br>
    <img width="450" alt="Convenience Store" src="https://user-images.githubusercontent.com/79801529/118387874-d1055980-b65b-11eb-95fe-ed30980b6dca.png"> <br>
