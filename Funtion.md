@@ -1,8 +1,9 @@
 편의점 재고 관리 프로그램 
 ===================
 
-함수 설명
+### 함수 설명
 -------
+ * 기본 struct 정보
 typedef struct{ <br>
         int type; // 제품 종류 ( 1. 음료  2. 과자  3. 라면  4. 밥,죽 ) <br>
 	char name[60]; // 제품 이름 <br>
@@ -12,26 +13,62 @@ typedef struct{ <br>
 } Product; <br>
 -> struct 함수를 통해 각 제품의 종류와 이름 가격과 무게를 저장한다. 
 
-int selectMenu()<br>
-<img width="257" alt="스크린샷 2021-05-09 오후 4 40 03" src="https://user-images.githubusercontent.com/79801529/117564190-d7d51f00-b0e5-11eb-80e2-03feae0e2299.png"> <br>
--> 편의점 재고 관리 프로그램의 선택사항 메뉴를 보여준다. 
+   #### 1) 메뉴 <br>
+   <img width="450" alt="Convenience Store" src="https://user-images.githubusercontent.com/79801529/118387768-402e7e00-b65b-11eb-9956-c169ab9c1b2c.png"> <br>
+    -> 편의점 재고관리 프로그램의 메뉴로 종료를 포함하여 선택 사항이 10가지의 메뉴로 구성되어있다
 
-int createProduct(Product *p) <br>
-![image](https://user-images.githubusercontent.com/74346290/117570344-ae77bb80-b104-11eb-88f3-336e4cd0419f.png) <br>
--> 편의점 재고 관리를 위한 상품을 추가를 위한 함수이다. 
+   #### 2) 추가 <br>
+   <img width="450" alt="스크린샷 2021-05-16 오후 4 29 19" src="https://user-images.githubusercontent.com/74346290/118389270-1a59a700-b664-11eb-9c7f-e5bc4e5ab27f.png"> <br>
+   -> 하나의 상품에 대한 종류/이름/가격/무게/재고에 대하여 추가하고 저장한다.
 
-int updateProduct(Product *p) <br>
-<img width="426" alt="스크린샷 2021-05-09 오후 4 49 01" src="https://user-images.githubusercontent.com/79801529/117564345-8d07d700-b0e6-11eb-8170-eabb0807cb45.png"> <br>
--> 기존에 있던 재고와 다르게 상품을 새로 추가하기 위한 함수이다. 
+   #### 3) 수정 <br>
+   <img width="450" alt="스크린샷 2021-05-16 오후 4 30 03" src="https://user-images.githubusercontent.com/74346290/118389284-2e050d80-b664-11eb-986f-e4d82cbd8049.png"> <br>
+   -> 상품에 대해서 종류/이름/가격/무게/재고 개수에 대한 오류가 있을때 수정하여 저장할 수 있다. 
 
-int deleteProduct(Product *p[], int no) <br>
-<img width="372" alt="스크린샷 2021-05-09 오후 9 04 00" src="https://user-images.githubusercontent.com/79801529/117571590-28f70a00-b10a-11eb-9c1d-54ca7643b9fb.png"> <br>
--> 해당 물품을 제거한다.  
+   #### 4) 삭제 <br>
+   <img width="450" alt="스크린샷 2021-05-16 오후 4 33 11" src="https://user-images.githubusercontent.com/74346290/118389321-73c1d600-b664-11eb-889c-f1a423a14b55.png"> <br>
 
-void listProduct(Product *p[],int num) <br>
-<img width="403" alt="스크린샷 2021-05-09 오후 9 08 05" src="https://user-images.githubusercontent.com/79801529/117571719-b5093180-b10a-11eb-9664-d3f8abb61c62.png"> <br>
--> 현재 편의점에 있는 상품들의 목록,재고, 무게,를 보여준다. 
 
-void managerStore(Product *p[], int num) <br>
-![image](https://user-images.githubusercontent.com/74346290/117570368-c5b6a900-b104-11eb-8b83-4bbb657b05a4.png) <br>
--> 현재 편의점에 있는 남은 재고의 모습을 보여준다. 
+   #### 5) 저장 <br>
+   <img width="450" alt="saveData" src="https://user-images.githubusercontent.com/74346290/118389442-f8145900-b664-11eb-8e7d-5a30d59e1693.png"> <br>
+   -> 현재 편의점에 있는 재고들을 저장할 수 있다. 
+
+   <img width="450" alt="스크린샷 2021-05-16 오후 4 41 02" src="https://user-images.githubusercontent.com/74346290/118389602-96a0ba00-b665-11eb-85d7-c864a8871359.png"> <br>
+   -> 저장 메뉴 실행결과
+
+
+
+   #### 6) 검색 <br>
+       (1) 제품으로 검색
+   <img width="450" alt="searchName" src="https://user-images.githubusercontent.com/74346290/118389485-22661680-b665-11eb-9bef-c66d617ab5b0.png"><br>
+   -> 저장한 이름으로 검색 할 수 있다. 
+
+       (2) 제품 종류로 검색 
+   <img width="450" alt="searchType" src="https://user-images.githubusercontent.com/74346290/118389493-25f99d80-b665-11eb-835d-dc9814fc7c29.png"> <br>
+   -> 저장한 종류를 통해 검색 할 수 있다. 
+
+       (3) 제품 가격으로 검색 
+   <img width="450" alt="searchPrice" src="https://user-images.githubusercontent.com/74346290/118389495-28f48e00-b665-11eb-952f-9ed28f6b7523.png"> <br>
+   -> 저장한 가격대(천원)을 단위로 검색 할 수 있다. 
+
+   #### 7) 재고관리 <br>
+   <img width="450" alt="Pasted Graphic 14" src="https://user-images.githubusercontent.com/79801529/118387870-cf3b9600-b65b-11eb-8952-32bf0279fb3d.png"> <br>
+   -> 현재 편의점 재고관리 프로그램에 저장한 프로그램에서 재고를 확인 할 수 있다. 
+
+   #### 8) 종료 <br>
+   <img width="450" alt="Convenience Store" src="https://user-images.githubusercontent.com/79801529/118387874-d1055980-b65b-11eb-95fe-ed30980b6dca.png"> <br>
+
+
+### -> 기술상세
+
+  1. 사용기술 스택
+   * C
+   * Makefile
+
+  2. 협업도구
+   * Gitgub
+   * Zoom
+   * Replit
+
+  3. IDE
+   * Visual Studio Code
