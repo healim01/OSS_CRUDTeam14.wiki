@@ -49,15 +49,15 @@
    -> 저장 메뉴 실행결과
 
    6) 검색 <br>
-       (1) 제품으로 검색
+       (1) 제품으로 검색 <br>
    <img width="450" alt="Pasted Graphic 11" src="https://user-images.githubusercontent.com/79801529/118387861-c6e35b00-b65b-11eb-8e12-a049f3337574.png"> <br>
    -> 저장한 이름으로 검색 할 수 있다. 
 
-       (2) 제품 종류로 검색
+       (2) 제품 종류로 검색 <br>
    <img width="450" alt="Pasted Graphic 12" src="https://user-images.githubusercontent.com/79801529/118387863-c945b500-b65b-11eb-862a-aadb8b298225.png"> <br>
    -> 저장한 종류를 통해 검색 할 수 있다. 
 
-       (3) 제품 가격으로 검색
+       (3) 제품 가격으로 검색 <br>
    <img width="450" alt="Pasted Graphic 13" src="https://user-images.githubusercontent.com/79801529/118387865-cc40a580-b65b-11eb-99ea-b39ff8244852.png"> <br>
    -> 저장한 가격대(천원)을 단위로 검색 할 수 있다. 
 
