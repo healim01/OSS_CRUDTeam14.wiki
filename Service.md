@@ -38,7 +38,7 @@
    -> 상품에 대해서 종류/이름/가격/무게/재고 개수에 대한 오류가 있을때 수정하여 저장할 수 있다. 
 
    4) 삭제 <br>
-   <img width="450" alt="스크린샷 2021-05-16 오후 4 33 11" src="https://user-images.githubusercontent.com/74346290/118389321-73c1d600-b664-11eb-889c-f1a423a14b55.png">
+   <img width="450" alt="스크린샷 2021-05-16 오후 4 33 11" src="https://user-images.githubusercontent.com/74346290/118389321-73c1d600-b664-11eb-889c-f1a423a14b55.png"> <br>
 
 
    5) 저장 <br>
