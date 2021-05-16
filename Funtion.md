@@ -25,11 +25,12 @@ typedef struct{ <br>
 
    #### 4) 삭제 <br>
    <img width="450" alt="스크린샷 2021-05-16 오후 4 33 11" src="https://user-images.githubusercontent.com/74346290/118389321-73c1d600-b664-11eb-889c-f1a423a14b55.png"> <br>
+   -> 해당 상품을 삭제하여 목록 리스트에서 지울 수 있다. 
 
 
    #### 5) 저장 <br>
    <img width="450" alt="saveData" src="https://user-images.githubusercontent.com/74346290/118389442-f8145900-b664-11eb-8e7d-5a30d59e1693.png"> <br>
-   -> 현재 편의점에 있는 재고들을 저장할 수 있다. 
+   -> 현재 편의점에 있는 재고들을 store.txt에 총 갯수, 상세 정보, 종류별 갯수로 분류하여 저장할 수 있다. 
 
    <img width="450" alt="스크린샷 2021-05-16 오후 4 41 02" src="https://user-images.githubusercontent.com/74346290/118389602-96a0ba00-b665-11eb-85d7-c864a8871359.png"> <br>
    -> 저장 메뉴 실행결과
