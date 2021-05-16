@@ -22,26 +22,25 @@
 
  ### -> 사용가이드 
 
-   1. 사용설명
+   #### 1. 사용설명
 
    #### 1) 메뉴 <br>
    <img width="450" alt="Convenience Store" src="https://user-images.githubusercontent.com/79801529/118387768-402e7e00-b65b-11eb-9956-c169ab9c1b2c.png"> <br>
     -> 편의점 재고관리 프로그램의 메뉴로 종료를 포함하여 선택 사항이 10가지의 메뉴로 구성되어있다
 
-
-   2) 추가 <br>
+   #### 2) 추가 <br>
    <img width="450" alt="스크린샷 2021-05-16 오후 4 29 19" src="https://user-images.githubusercontent.com/74346290/118389270-1a59a700-b664-11eb-9c7f-e5bc4e5ab27f.png"> <br>
    -> 하나의 상품에 대한 종류/이름/가격/무게/재고에 대하여 추가하고 저장한다.
 
-   3) 수정 <br>
+   #### 3) 수정 <br>
    <img width="450" alt="스크린샷 2021-05-16 오후 4 30 03" src="https://user-images.githubusercontent.com/74346290/118389284-2e050d80-b664-11eb-986f-e4d82cbd8049.png"> <br>
    -> 상품에 대해서 종류/이름/가격/무게/재고 개수에 대한 오류가 있을때 수정하여 저장할 수 있다. 
 
-   4) 삭제 <br>
+   #### 4) 삭제 <br>
    <img width="450" alt="스크린샷 2021-05-16 오후 4 33 11" src="https://user-images.githubusercontent.com/74346290/118389321-73c1d600-b664-11eb-889c-f1a423a14b55.png"> <br>
 
 
-   5) 저장 <br>
+   #### 5) 저장 <br>
    <img width="450" alt="saveData" src="https://user-images.githubusercontent.com/74346290/118389442-f8145900-b664-11eb-8e7d-5a30d59e1693.png"> <br>
    -> 현재 편의점에 있는 재고들을 저장할 수 있다. 
 
@@ -50,7 +49,7 @@
 
 
 
-   6) 검색 <br>
+   #### 6) 검색 <br>
        (1) 제품으로 검색 <br>
    <img width="450" alt="searchName" src="https://user-images.githubusercontent.com/74346290/118389485-22661680-b665-11eb-9bef-c66d617ab5b0.png"><br>
    -> 저장한 이름으로 검색 할 수 있다. 
@@ -63,11 +62,11 @@
    <img width="450" alt="searchPrice" src="https://user-images.githubusercontent.com/74346290/118389495-28f48e00-b665-11eb-952f-9ed28f6b7523.png"> <br>
    -> 저장한 가격대(천원)을 단위로 검색 할 수 있다. 
 
-   7) 재고관리 <br>
+   #### 7) 재고관리 <br>
    <img width="450" alt="Pasted Graphic 14" src="https://user-images.githubusercontent.com/79801529/118387870-cf3b9600-b65b-11eb-8952-32bf0279fb3d.png"> <br>
    -> 현재 편의점 재고관리 프로그램에 저장한 프로그램에서 재고를 확인 할 수 있다. 
 
-   8) 종료 <br>
+   #### 8) 종료 <br>
    <img width="450" alt="Convenience Store" src="https://user-images.githubusercontent.com/79801529/118387874-d1055980-b65b-11eb-95fe-ed30980b6dca.png"> <br>
 
 
