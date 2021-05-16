@@ -15,7 +15,7 @@ Mini project 기능
 
 ### 목차
 
-####[1. 서비스](https://github.com/healimfx/OSS_CRUDTeam14.wiki.git)
+[1. 서비스](https://github.com/healimfx/OSS_CRUDTeam14.wiki.git)
 
 
 [2. 함수 기능](https://github.com/healimfx/OSS_CRUDTeam14.wiki.git)
