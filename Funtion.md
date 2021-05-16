@@ -38,7 +38,7 @@ typedef struct{ <br>
 
 
    #### 6) 검색 <br>
-       1)) 제품으로 검색
+       1)) 제품으로 검색  
    <img width="450" alt="searchName" src="https://user-images.githubusercontent.com/74346290/118389485-22661680-b665-11eb-9bef-c66d617ab5b0.png"><br>
    -> 저장한 이름으로 검색 할 수 있다. 
 
