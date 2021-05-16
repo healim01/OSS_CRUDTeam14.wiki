@@ -1,6 +1,7 @@
 ## 2. 함수 기능
 
- * 기본 struct 정보
+ * 기본 struct 정보 
+
 typedef struct{ <br>
         int type; // 제품 종류 ( 1. 음료  2. 과자  3. 라면  4. 밥,죽 ) <br>
 	char name[60]; // 제품 이름 <br>
