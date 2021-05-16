@@ -65,10 +65,11 @@ typedef struct{ <br>
    * C
    * Makefile
 
+
   2. 협업도구
    * Gitgub
    * Zoom
-   * Replit
+
 
   3. IDE
    * Visual Studio Code
